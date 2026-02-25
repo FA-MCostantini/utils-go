@@ -1,0 +1,11 @@
+{
+  "Status": "valid",
+  "PolicyData": {
+    "PolicyStatus": "active",
+    "ProductCode": "PROD001",
+    "Valuation": [
+      {"TotalReservePolicyCurrency": "100.50"},
+      {"TotalReservePolicyCurrency": "200.25"}
+    ]
+  }
+}
